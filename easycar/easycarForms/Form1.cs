@@ -8,7 +8,7 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 
-namespace easycarUI
+namespace easycarForms
 {
     public partial class Form1 : Form
     {

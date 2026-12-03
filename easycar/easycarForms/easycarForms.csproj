@@ -4,10 +4,10 @@
   <PropertyGroup>
     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
     <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
-    <ProjectGuid>{5C3B4A6A-C62B-463F-B23B-93AA895685B3}</ProjectGuid>
+    <ProjectGuid>{58E3EC8C-9897-4A32-A5A3-2C1CC44E553D}</ProjectGuid>
     <OutputType>WinExe</OutputType>
-    <RootNamespace>easycarUI</RootNamespace>
-    <AssemblyName>easycarUI</AssemblyName>
+    <RootNamespace>easycarForms</RootNamespace>
+    <AssemblyName>easycarForms</AssemblyName>
     <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
     <FileAlignment>512</FileAlignment>
     <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>

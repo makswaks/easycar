@@ -5,11 +5,11 @@ using System.Runtime.InteropServices;
 // Allgemeine Informationen über eine Assembly werden über die folgenden
 // Attribute gesteuert. Ändern Sie diese Attributwerte, um die Informationen zu ändern,
 // die einer Assembly zugeordnet sind.
-[assembly: AssemblyTitle("easycarUI")]
+[assembly: AssemblyTitle("easycarForms")]
 [assembly: AssemblyDescription("")]
 [assembly: AssemblyConfiguration("")]
 [assembly: AssemblyCompany("Kreis Mettmann")]
-[assembly: AssemblyProduct("easycarUI")]
+[assembly: AssemblyProduct("easycarForms")]
 [assembly: AssemblyCopyright("Copyright © Kreis Mettmann 2026")]
 [assembly: AssemblyTrademark("")]
 [assembly: AssemblyCulture("")]
@@ -20,7 +20,7 @@ using System.Runtime.InteropServices;
 [assembly: ComVisible(false)]
 
 // Die folgende GUID bestimmt die ID der Typbibliothek, wenn dieses Projekt für COM verfügbar gemacht wird
-[assembly: Guid("5c3b4a6a-c62b-463f-b23b-93aa895685b3")]
+[assembly: Guid("58e3ec8c-9897-4a32-a5a3-2c1cc44e553d")]
 
 // Versionsinformationen für eine Assembly bestehen aus den folgenden vier Werten:
 //

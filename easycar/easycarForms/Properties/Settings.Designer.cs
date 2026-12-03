@@ -8,7 +8,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace easycarUI.Properties
+namespace easycarForms.Properties
 {
 
 

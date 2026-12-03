@@ -1,4 +1,4 @@
-﻿namespace easycarUI
+﻿namespace easycarForms
 {
     partial class Form1
     {
