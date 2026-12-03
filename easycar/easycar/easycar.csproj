@@ -95,6 +95,7 @@
     </Reference>
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Buchung.cs" />
     <Compile Include="EasyCarGenerator.cs" />
     <Compile Include="Fahrzeug.cs" />
     <Compile Include="Fahrzeugdatenbank.cs" />

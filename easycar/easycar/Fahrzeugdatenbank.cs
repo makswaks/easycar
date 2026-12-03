@@ -117,13 +117,14 @@ namespace easycar
                         while (reader.Read())
                         {
                             var buchung = new Buchung
-                            {
-                                BuchungId = reader.GetInt32("buchung_id"),
-                                FahrzeugId = reader.GetInt32("fahrzeug_id"),
-                                StartDatum = reader.GetDateTime("start_datum"),
-                                EndDatum = reader.GetDateTime("end_datum"),
-                                KundeID = reader.GetInt32("kunde_id")
-                            };
+                            (
+                                reader.GetInt32("buchung_id"),
+                                reader.GetInt32("fahrzeug_id"),
+                                reader.GetInt32("kunde_id"),
+                                reader.GetDateTime("start_datum"),
+                                reader.GetDateTime("end_datum")
+                                
+                            );
 
                             buchungen.Add(buchung);
                         }
