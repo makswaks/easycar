@@ -5,6 +5,8 @@ VisualStudioVersion = 17.9.34607.119
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "easycar", "easycar\easycar.csproj", "{6BB66BDC-B1F7-4178-80A6-D8EFB2159240}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "easycarUI", "..\easycarUI\easycarUI.csproj", "{5C3B4A6A-C62B-463F-B23B-93AA895685B3}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,6 +17,10 @@ Global
 		{6BB66BDC-B1F7-4178-80A6-D8EFB2159240}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{6BB66BDC-B1F7-4178-80A6-D8EFB2159240}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{6BB66BDC-B1F7-4178-80A6-D8EFB2159240}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5C3B4A6A-C62B-463F-B23B-93AA895685B3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5C3B4A6A-C62B-463F-B23B-93AA895685B3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5C3B4A6A-C62B-463F-B23B-93AA895685B3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5C3B4A6A-C62B-463F-B23B-93AA895685B3}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
